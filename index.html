@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Watcharapong Diamond Timklaypachara — Medical student and AI researcher." />
+  <title>Watcharapong “Diamond” Timklaypachara</title>
+  <style>
+    :root {
+      --background: #f7f9fc;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #667085;
+      --primary: #315efb;
+      --border: #e4e7ec;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.65;
+    }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: min(920px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header { padding: 88px 0 48px; }
+
+    .eyebrow {
+      color: var(--primary);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+
+    h1 {
+      margin: 10px 0 12px;
+      font-size: clamp(2.25rem, 6vw, 4.25rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    .subtitle { max-width: 650px; color: var(--muted); font-size: 1.15rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+    .button {
+      display: inline-block;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      padding: 9px 16px;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .button:hover { border-color: var(--primary); text-decoration: none; }
+    section { padding: 28px 0; border-top: 1px solid var(--border); }
+    h2 { margin: 0 0 18px; font-size: 1.45rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .card .meta { color: var(--primary); font-size: 0.82rem; font-weight: 700; margin-bottom: 8px; }
+    .card p + p { margin-top: 12px; }
+    ul { margin: 0; padding-left: 20px; }
+    li + li { margin-top: 10px; }
+    footer { padding: 32px 0 48px; color: var(--muted); text-align: center; }
+
+    @media (max-width: 600px) {
+      header { padding-top: 56px; }
+      .container { width: min(100% - 28px, 920px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="eyebrow">Medical AI Researcher</div>
+      <h1>Watcharapong “Diamond” Timklaypachara</h1>
+      <p class="subtitle">
+        MD–MEng candidate at Mahidol University, Thailand. Working across medical
+        image analysis, cardiovascular AI, oncological imaging, and clinical
+        language models.
+      </p>
+      <div class="links">
+        <a class="button" href="https://scholar.google.com/citations?user=FJPQKCMAAAAJ">Google Scholar</a>
+        <a class="button" href="https://github.com/biodatlab">BioDat Lab</a>
+        <a class="button" href="mailto:watcharapong.tim@student.mahidol.edu">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Research Interests</h2>
+      <div class="grid">
+        <div class="card"><h3>Medical Imaging</h3><p>Segmentation, generalization across datasets, DICOM/NIfTI, MONAI, and cardiac imaging.</p></div>
+        <div class="card"><h3>Multimodal AI</h3><p>Vision–language models, clinical reasoning, retrieval-augmented generation, and RAG systems.</p></div>
+        <div class="card"><h3>Reliable Medical AI</h3><p>External validation, reproducibility, prompt sensitivity, and responsible geographic representation.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="meta">MICCAI 2026 · First Author</div>
+          <h3>KAN-AINet</h3>
+          <p>Generalizable polyp segmentation using Kolmogorov–Arnold Networks.</p>
+          <p><a href="https://papers.miccai.org/miccai-2026/0524-Paper5427.html">Paper</a> · <a href="https://github.com/biodatlab/kanainet">Code</a> · <a href="https://huggingface.co/biodatlab/kanainet">Weights</a></p>
+        </article>
+        <article class="card">
+          <div class="meta">MICCAI 2026 · Co-author</div>
+          <h3>MedFuse-Seg</h3>
+          <p>Medical segmentation and reasoning across imaging modalities.</p>
+          <p><a href="https://papers.miccai.org/miccai-2026/0634-Paper2934.html">Paper</a> · <a href="https://github.com/biodatlab/medfuse-seg">Code</a> · <a href="https://huggingface.co/datasets/biodatlab/Med-ReasonSeg">Dataset</a></p>
+        </article>
+        <article class="card">
+          <div class="meta">COLM 2025 · First Author</div>
+          <h3>Scientific Figure Caption Generation</h3>
+          <p>Figure context and prompt optimization for the SciCap Challenge.</p>
+          <p><a href="https://arxiv.org/abs/2510.07993">Preprint</a> · <a href="https://github.com/biodatlab/scicap-titipapa">Code</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ongoing Research</h2>
+      <div class="grid">
+        <div class="card"><h3>MGMT Prediction in Glioblastoma</h3><p>Co-first author · Multicohort MRI and multiomics evaluation.</p></div>
+        <div class="card"><h3>Takotsubo Cardiomyopathy</h3><p>AI lead · Clinical and echocardiographic outcome prediction.</p></div>
+        <div class="card"><h3>DeepAlveolar</h3><p>First author · Automated stereological analysis of lung histopathology.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Programming:</strong> Python, PyTorch, Hugging Face Transformers, MONAI, scikit-learn, NumPy, and pandas</li>
+        <li><strong>Medical AI:</strong> DICOM/NIfTI, survival analysis, EHR event-stream modelling, multimodal learning, RAG, and local LLM deployment</li>
+        <li><strong>Tools:</strong> Git, GitHub, Linux, Jupyter, and VS Code</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Recognition &amp; Leadership</h2>
+      <ul>
+        <li>MICCAI Society Travel Grant, 2026</li>
+        <li>Leaderboard winner, 3rd SciCap Challenge at LM4Sci / COLM 2025</li>
+        <li>Global Young Scientists Summit delegate, 2025–2026</li>
+        <li>Dean’s Research Award and THB 100,000 grant, AMEE 2024</li>
+        <li>Technical Program Committee reviewer, IEEE ISBI 2027</li>
+        <li>Vice President, Ramathibodi Medical Student Council, 2026–2027</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><div class="container">Watcharapong “Diamond” Timklaypachara</div></footer>
+</body>
+</html>
